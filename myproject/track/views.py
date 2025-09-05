@@ -2,6 +2,7 @@ from django.shortcuts import render
 from django.http import HttpResponse
 # Create your views here.
 def alltracks(request):
+    
     tracks=[[1,'Django'],[2,'Flask'],[3,'Dovops'],[4,'Python']]
     return render(request,'track/list.html',context={'tracks':tracks})
 
